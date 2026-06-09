@@ -1,0 +1,41 @@
+Opp ID,Opportunity Name,Account,Owner,Stage,Amount ($),Close Date,Created Date,Last Activity Date
+2001,Juniper Retail - Pilot,Juniper Retail,A. Rivera,Prospecting,8000,2026-06-14,2026-03-09,2026-06-02
+2002,Ionic Labs - Pilot,Ionic Labs,J. Chen,Proposal,8000,2026-06-14,2026-05-11,2026-06-05
+2003,Kestrel Air - Platform,Kestrel Air,J. Chen,Closed Won,120000,2026-09-13,2026-01-31,2026-05-05
+2004,Kestrel Air - Platform,Kestrel Air,S. Patel,Proposal,45000,2026-09-08,2026-03-08,2026-06-02
+2005,Acme Robotics - Bundle,Acme Robotics,A. Rivera,Needs Analysis,45000,2026-09-12,2026-03-12,2026-06-02
+2006,Harbor Media - Renewal,Harbor Media,A. Rivera,Needs Analysis,45000,2026-05-29,2026-03-30,2026-05-24
+2007,Maple Outdoors - Renewal,Maple Outdoors,M. Okonkwo,Qualification,12000,2026-08-19,2026-02-10,2026-05-29
+2008,Cedar Logistics - Expansion,Cedar Logistics,S. Patel,Closed Won,30000,2026-06-30,2026-04-30,2026-05-24
+2009,Ferrum Steel - Platform,Ferrum Steel,M. Okonkwo,Needs Analysis,120000,2026-06-01,2026-03-23,2026-05-24
+2010,Ferrum Steel - Bundle,Ferrum Steel,S. Patel,Needs Analysis,12000,2026-08-06,2026-03-25,2026-05-24
+2011,Nimbus Cloud - Pilot,Nimbus Cloud,S. Patel,Closed Won,80000,2026-07-20,2026-04-12,2026-05-05
+2012,Nimbus Cloud - Platform,Nimbus Cloud,A. Rivera,Negotiation,60000,2026-06-14,2026-02-15,2026-03-04
+2013,Maple Outdoors - Bundle,Maple Outdoors,S. Patel,Prospecting,15000,2026-09-03,2026-04-08,2026-06-02
+2014,Ionic Labs - Pilot,Ionic Labs,M. Okonkwo,Proposal,120000,2026-05-20,2026-03-15,2026-06-02
+2015,Lumen Energy - Platform,Lumen Energy,M. Okonkwo,Closed Won,45000,2026-06-27,2026-04-20,2026-03-04
+2016,Harbor Media - Expansion,Harbor Media,M. Okonkwo,Closed Lost,15000,2026-08-02,2026-01-09,2026-05-24
+2017,Lumen Energy - Platform,Lumen Energy,A. Rivera,Qualification,120000,2026-08-08,2026-01-03,2026-03-04
+2018,Nimbus Cloud - Platform,Nimbus Cloud,S. Patel,Needs Analysis,30000,2026-09-13,2026-03-18,2026-06-02
+2019,Maple Outdoors - Renewal,Maple Outdoors,T. Novak,Prospecting,120000,2026-09-08,2026-04-16,2026-05-29
+2020,Maple Outdoors - Bundle,Maple Outdoors,M. Okonkwo,Negotiation,60000,2026-07-08,2026-03-25,2026-05-05
+2021,Grove Financial - Platform,Grove Financial,T. Novak,Negotiation,80000,2026-06-14,2026-04-18,2026-04-20
+2022,Harbor Media - Expansion,Harbor Media,A. Rivera,Qualification,22000,2026-09-13,2026-05-17,2026-06-05
+2023,Nimbus Cloud - Expansion,Nimbus Cloud,T. Novak,Prospecting,45000,2026-07-28,2026-04-30,2026-03-04
+2024,Bluepeak Health - Platform,Bluepeak Health,A. Rivera,Closed Won,80000,2026-08-30,2026-03-17,2026-05-24
+2025,Juniper Retail - Platform,Juniper Retail,S. Patel,Proposal,45000,2026-05-31,2026-01-30,2026-06-02
+2026,Kestrel Air - Expansion,Kestrel Air,S. Patel,Needs Analysis,12000,2026-09-13,2026-03-16,2026-03-04
+2027,Bluepeak Health - Pilot,Bluepeak Health,A. Rivera,Needs Analysis,80000,2026-06-06,2026-03-16,2026-03-04
+2028,Northwind Trading - Bundle,Northwind Trading,S. Patel,Closed Won,120000,2026-07-17,2026-05-15,2026-05-29
+2029,Grove Financial - Renewal,Grove Financial,S. Patel,Qualification,60000,2026-06-14,2026-05-03,2026-03-29
+2030,Delphi Software - Platform,Delphi Software,T. Novak,Proposal,120000,2026-09-08,2026-01-14,2026-05-24
+2031,Kestrel Air - Pilot,Kestrel Air,T. Novak,Negotiation,8000,2026-09-13,2026-02-27,2026-03-04
+2032,Bluepeak Health - Expansion,Bluepeak Health,S. Patel,Prospecting,120000,2026-06-04,2026-04-28,2026-06-02
+2033,Acme Robotics - Renewal,Acme Robotics,J. Chen,Negotiation,22000,2026-09-02,2026-05-08,2026-04-20
+2034,Juniper Retail - Bundle,Juniper Retail,M. Okonkwo,Closed Won,45000,2026-06-20,2026-03-18,2026-05-05
+2035,Nimbus Cloud - Pilot,Nimbus Cloud,J. Chen,Closed Lost,12000,2026-06-12,2026-05-16,2026-06-02
+2036,Harbor Media - Renewal,Harbor Media,J. Chen,Needs Analysis,15000,2026-07-19,2026-02-18,2026-04-20
+2037,Grove Financial - Pilot,Grove Financial,M. Okonkwo,Closed Lost,120000,2026-09-30,2026-03-02,2026-06-05
+2038,Nimbus Cloud - Renewal,Nimbus Cloud,M. Okonkwo,Closed Won,12000,2026-06-14,2026-04-14,2026-05-29
+2039,Ionic Labs - Renewal,Ionic Labs,A. Rivera,Qualification,45000,2026-07-24,2026-03-27,2026-03-04
+2040,Acme Robotics - Renewal,Acme Robotics,J. Chen,Closed Won,60000,2026-09-08,2026-03-09,2026-05-29
