@@ -1,0 +1,13 @@
+Lead Name,Account,Owner,Status,Created Date,Last Activity Date,First Activity Date,Email,Lead Source,Amount
+Dana Reyes,Northwind Logistics,Sam Carter,Working,2026-05-02,2026-05-29,2026-05-03,dana@northwind.com,Webinar,18000
+Theo Brandt,Northwind Logistics,Priya Anand,Working,2026-05-02,2026-05-28,2026-05-04,theo@northwind.com,Webinar,18000
+Marcus Vlow,Helios Bank,,New,2026-05-20,,,marcus@heliosbank.com,Paid Search,25000
+Sana Rivera,Cedar Health,Sam Carter,Working,2026-04-10,2026-04-12,2026-05-29,sana@cedarhealth.com,Referral,40000
+Devin Cole,Cedar Health,Sam Carter,New,2026-04-10,,,sana@cedarhealth.com,Referral,40000
+Quinn Park,Aurora SaaS,Priya Anand,Attempting,2026-06-08,2026-06-09,2026-06-09,quinn@aurora.io,Inbound,12000
+Lena Ford,Vertex Manufacturing,,New,2026-05-15,,,lena@vertex.com,Trade Show,30000
+Omar Diaz,Vertex Manufacturing,Sam Carter,Working,2026-06-05,2026-06-06,2026-06-06,omar@vertex.com,Trade Show,30000
+Rosa Klein,Atlas Freight,Priya Anand,Working,2026-03-01,2026-03-15,2026-03-02,rosa@atlasfreight.com,Outbound,22000
+Hugo Bell,Sterling Capital,Sam Carter,Attempting,2026-06-07,2026-06-08,2026-06-08,hugo@sterling.com,Inbound,15000
+Iris Wong,Sterling Capital,,New,2026-05-25,,,iris@sterling.com,Paid Search,15000
+Noah Frye,Beacon Health,Priya Anand,Working,2026-06-01,2026-06-02,2026-06-09,noah@beacon.com,Webinar,20000

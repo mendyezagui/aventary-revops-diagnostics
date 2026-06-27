@@ -24,9 +24,9 @@ They still work.
 |-------|--------------------|--------|
 | **[Pipeline X-Ray](skills/pipeline-xray/)** | How much of my reported pipeline is defensible? (0–100 Integrity Score) | ✅ Live |
 | **[Forecast Stress Test](skills/forecast-stress-test/)** | How much can I actually expect to book vs. what I'm quoting? | ✅ Live |
-| Routing Leak Finder | Which paid-for leads quietly went nowhere? | 🔜 Coming |
-| Signal Loss Detector | What churn/upsell signals are buried in my conversations? | 🔜 Coming |
-| Executive Scorecard | One rollup verdict: are we ready to put AI in front of a customer? | 🔜 Coming |
+| **[Routing Leak Finder](skills/routing-leak-finder)**   | Which paid-for leads quietly went nowhere? (0–100 Routing Health Score) | ✅ Live   |
+| **[Signal Loss Detector](skills/signal-loss-detector)** | What churn/upsell signals are buried in my conversations?               | ✅ Live   |
+| **[Executive Scorecard](skills/executive-scorecard)**   | One rollup verdict: are we ready to put AI in front of a customer?      | ✅ Live   |
 
 ## Quick start
 
@@ -39,6 +39,16 @@ python3 skills/pipeline-xray/scripts/pipeline_xray.py your_pipeline.csv
 
 # How much can I actually expect to book?
 python3 skills/forecast-stress-test/scripts/forecast_stress_test.py your_pipeline.csv
+
+# Which leads went nowhere?
+python3 skills/routing-leak-finder/scripts/routing_leak_finder.py your_leads.csv
+
+# What churn/upsell is buried in our conversations?
+python3 skills/signal-loss-detector/scripts/signal_loss_detector.py your_notes.txt
+
+# One rollup: are we ready for AI?
+python3 skills/executive-scorecard/scripts/executive_scorecard.py \
+  --pipeline opps.csv --leads leads.csv --notes tickets.csv
 ```
 
 No file handy? Try the included synthetic dataset:
